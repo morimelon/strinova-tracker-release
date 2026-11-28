@@ -20,12 +20,12 @@ itself is never touched.
 
 ---
 
-## What's new in 0.4.2
+## What's new in 0.4.3
 
-- **Conquest:** zones on the theater map, the zone in play and each team's progress to 200, hold time, a zone control card and new achievement tags.
-- **Pixel theme:** an 80s arcade on VHS, with pixel fonts and icons, scanlines and rising embers. A new theme picker previews every theme.
-- **Replay and Rounds tables** follow the map as it plays, and full-match modes get damage per opponent and weapon.
-- **Each custom theme** has its own team colours, the Demolition modes share one chip, and the Discord status shows **In Game** outside Demolition.
+- **Rounds tab, reworked:** scoreboard, map and kill feed side by side, match totals up to any round, live combat score, sortable columns and health and armor tanks.
+- **Round clock:** click the score panel for the round's clock, which swaps to the bomb's fuse once it's planted.
+- **Buffs and debuffs** for every character's skills show in the theater, with a hover naming the skill and who applied it.
+- **Faster matches:** tabs switch without reloading, and the Replay tab, the minimap's grenades and skills and the Discord status's name and level are new too.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
@@ -75,8 +75,9 @@ skills used, an Attack / Defense split, stats per character, and the team-vs-tea
 ### 🎬 Round theater
 Replay any round on the minimap: player positions and trails, HP and armor, weapons, ammo and
 reloads, the gun or grenade in hand, grenade and skill areas, awakenings, bomb carrier, plant and
-defuse countdowns, revives and a timed kill feed. Turn on floating damage numbers and duel lines.
-Scrub, change speed, zoom, rotate the map, follow a player or go full screen.
+defuse countdowns, revives, buffs and debuffs, and a timed kill feed. Turn on floating damage numbers
+and duel lines. Scrub, change speed, zoom, rotate the map, follow a player or go full screen. The Rounds
+tab plays each round beside its scoreboard, with match totals up to any round and the round clock.
 
 </td>
 <td valign="top">
@@ -108,8 +109,9 @@ and can download your older replays the game still lists, so your history keeps 
 
 ### 💬 Discord status
 Shows *Playing Strinova* on your Discord profile with no setup: queue, mode and map, the round
-and score, your character's icon with K/D/A on hover, your party size and a timer. Closing the
-window keeps the tracker in the system tray, so your status stays up.
+and score, your character's icon with kills, deaths and assists on hover, your name and level,
+your party size and a timer. Closing the window keeps the tracker in the system tray, so your
+status stays up.
 
 </td>
 <td valign="top">

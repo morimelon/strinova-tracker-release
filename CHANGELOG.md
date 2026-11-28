@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.4.3: a reworked Rounds tab, buffs and debuffs, and faster matches
+
+### New
+
+- **Rounds tab, reworked:** the scoreboard on the left, the map in the middle and the kill feed on the right.
+  - A round strip with each round's result, and a gap where the teams swap sides.
+  - Previous and next buttons, the round's result and how long was left on the clock.
+  - A **This round / Match so far** switch: kills, knock-downs, deaths, assists, damage and combat score for the round alone, or added up from round 1, with the score so far.
+- **Sortable scoreboard:** click any column on the Rounds or Replay tab. While the map plays, rows slide past each other as players overtake. **Match so far** starts sorted by damage.
+- **Live combat score:** the CS column follows the map as the round plays, to one decimal.
+- **Health and armor tanks:** each player's status pill fills with their health and armor like liquid in a glass tank, gold while knocked down and empty when dead.
+- **Round clock:** click the score panel and a clock rises between the scores. It holds at 2:00 until the barrier drops, then counts down. When the bomb is planted it closes and reopens on the 50 second fuse. It turns red with hundredths for the round's last 15 seconds and the bomb's last 10.
+- **Minimap:** grenades and skills with their areas, the bomb carrier's badge and the blast show on the Rounds and Replay map. Avatars are smaller, and **1x / 2x** buttons sit beside the callouts switch.
+- **Buffs and debuffs** (theater): every character's skills now show on the player cards.
+  - In green: **Armor Recovery**, **Fire Rate Up**, **Weapon Usability Up**, **Speed Up**, **DMG Up**, **DMG Reduction**, **Temp Armor**, **Max HP Up**, **Max Armor Up**, **Levitating** and **Rebirth**.
+  - In the warning colour: **Withered**, **Vulnerable**, **Slipping**, **Stunned**, **Disoriented**, **Burning**, **Corroded**, **Armor Drain**, **Fire Rate Down**, **Weapon Usability Down**, **Inaccurate**, **Tracked**, **Hunted**, **Flashed** and **Perception Down**.
+  - Hover a pill for the skill behind it, what it does and who applied it, such as *Withered · Sandstorm (5 HP/s drained, recovered afterwards) · from Sandy*.
+- **Loading card:** opening a match, or a tab that takes a moment, shows what's loading.
+
+### Changed
+
+- **Replay tab** (Team Arena, Team Deathmatch, Escort, Conquest): the same layout as the Rounds tab, with the final score in the header and the live team score under the map.
+- **Numbers count up** as the map plays, like the theater's.
+- **Theater bomb panel:** in every theme it follows the bomb's colour while it ticks, and turns red for the last 10 seconds.
+- **Discord status:** hovering the logo shows your name and level, and the character badge reads **6K/4D/2A** so it's clear which number is which.
+- **Faster tab switching:** a match's data is kept while you switch tabs, and its replay data loads in the background, so Rounds and Replay open without waiting.
+
+### Fixed
+
+- **Statuses that were missed:** Mara's Grim Reaper silence, Maddelena's string-block, Kanami's Showtime stun and flashbangs now show. Cielle's charge shows as **Stunned** instead of String-blocked.
+- **The end of a round** no longer clears the map: grenades and skills still placed when the round ends stay on the map and in the theater.
+
+### Note
+
+- Your matches are read again once the first time you open 0.4.3, for the buff and debuff pills and the live combat score. It can take a few minutes, and the app stays usable while it runs.
+
 ## 0.4.2: Conquest, the Pixel theme and replay tables that follow the map
 
 ### New
