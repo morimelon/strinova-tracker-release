@@ -4,7 +4,7 @@
 
 <br>
 
-[![Latest release](https://img.shields.io/github/v/release/x-mori/strinova-tracker-release?style=for-the-badge&color=ff6a2b&labelColor=0b111b&label=release)](https://github.com/x-mori/strinova-tracker-release/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/x-mori/strinova-tracker-release?style=for-the-badge&color=ff6a2b&labelColor=0b111b&label=release&cacheSeconds=3600)](https://github.com/x-mori/strinova-tracker-release/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/x-mori/strinova-tracker-release/total?style=for-the-badge&color=4d8dff&labelColor=0b111b)](https://github.com/x-mori/strinova-tracker-release/releases)
 [![Platform](https://img.shields.io/badge/windows-10%20%7C%2011-8ab4ff?style=for-the-badge&labelColor=0b111b&logo=windows&logoColor=white)](#requirements)
 [![Price](https://img.shields.io/badge/price-free-22c99a?style=for-the-badge&labelColor=0b111b)](#install)
