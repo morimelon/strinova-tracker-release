@@ -20,12 +20,12 @@ itself is never touched.
 
 ---
 
-## What's new in 0.4.3
+## What's new in 0.4.4
 
-- **Rounds tab, reworked:** scoreboard, map and kill feed side by side, match totals up to any round, live combat score, sortable columns and health and armor tanks.
-- **Round clock:** click the score panel for the round's clock, which swaps to the bomb's fuse once it's planted.
-- **Buffs and debuffs** for every character's skills show in the theater, with a hover naming the skill and who applied it.
-- **Faster matches:** tabs switch without reloading, and the Replay tab, the minimap's grenades and skills and the Discord status's name and level are new too.
+- **Status icons** in the theater: a pill for each buff and debuff that opens to show its timer, with **∞** for always-on passives.
+- **Effects and loadout tooltips:** click a player's status icons for each effect's skill, source and timer, or their skill, ultimate and melee icons for cooldowns, ultimate points and melee damage by body part.
+- **Withered HP** in the health bar, cooldown sweeps on skill icons, armor icons and who knocked a player down.
+- **Stacked avatars** for players who swapped characters, more varied player colours, wider pages and progress with time left while syncing.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 

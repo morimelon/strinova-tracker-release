@@ -1,5 +1,49 @@
 # Changelog
 
+## 0.4.4: status icons, effect and loadout tooltips, and Withered HP
+
+### New
+
+- **Status icons** (theater): each player card shows a row of icon pills for every buff and debuff the player had that round, lined up from the right.
+  - A pill opens to show its timer and closes again in the last second. It dims when the effect runs out and lights up if the player gets it again.
+  - Green for buffs, the warning colour for debuffs, and the bomb colour while planting.
+  - Always-on passives, such as Eika's healing, show **∞** instead of a timer.
+- **Effects tooltip:** click a player's status icons for a list of their active effects, three at a time.
+  - Each one shows its skill or awakening icon, its name, what it does, the character who applied it and its timer.
+  - It slides out beside the card and closes by itself when the effects run out. **Esc** also closes it.
+- **Loadout tooltip:** click the skill, ultimate and melee icons on a player card.
+  - **Skill:** a short description and its cooldown.
+  - **Ultimate:** points as diamonds, or a meter with totals like **4.32k** in full-match modes.
+  - **Audrey:** her skill gun's rounds.
+  - **Melee:** damage by body part, as four bars.
+  - **Throwables:** your grenades, with the one in hand marked.
+- **Cooldown sweep:** the skill and ultimate icons on player cards fill back in clockwise while they recharge.
+- **Withered HP:** the health bar shows the HP Withered has taken in crimson, and fills back in as it recovers.
+- **Armor icons:** a purple or gold armor icon beside each player's armor value.
+- **Knock-downs** show who knocked the player down.
+- **Stacked avatars:** on scoreboards, a player who swapped characters between halves shows both, one in front of the other. Character filters work as before.
+- **Sync progress:** hover the sync pill while replays parse or wiki data downloads to see progress, time taken and time left.
+
+### Changed
+
+- **Player colours** in the theater's multi-colour view are more varied, so players are easier to tell apart.
+- **Callouts** switch on from a button in the map's control panel, in the theater and on the Maps page.
+- **Wider pages:** panels stretch further across large windows.
+- **Aesthetic theme:** the theater's round result buttons and health bars use the team colours.
+- **Futuristic theme:** the planted bomb is neon orange until its last 10 seconds turn it red.
+- **Pixel theme:** the encounter traits chart and the theater's map controls have square, pixel-style edges.
+
+### Fixed
+
+- **Withered's timer** now runs until the HP is fully recovered.
+- **Mara's skill cooldown** now shows.
+- **Status timers** no longer make the icon row shift and wrap as they count down.
+- **Sync** no longer stops on a replay it can't read. It skips that replay and carries on.
+
+### Note
+
+- Your matches are read again once the first time you open 0.4.4, for the status icons and Withered HP. It can take a few minutes, and the app stays usable while it runs.
+
 ## 0.4.3: a reworked Rounds tab, buffs and debuffs, and faster matches
 
 ### New
