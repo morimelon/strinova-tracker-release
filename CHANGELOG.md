@@ -32,6 +32,7 @@
 - **Aesthetic theme:** the theater's round result buttons and health bars use the team colours.
 - **Futuristic theme:** the planted bomb is neon orange until its last 10 seconds turn it red.
 - **Pixel theme:** the encounter traits chart and the theater's map controls have square, pixel-style edges.
+- **Credits:** a new avatar, and links to the renamed GitHub account, **morimelon**.
 
 ### Fixed
 
