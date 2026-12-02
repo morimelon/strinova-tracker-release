@@ -4,8 +4,8 @@
 
 <br>
 
-[![Latest release](https://img.shields.io/github/v/release/x-mori/strinova-tracker-release?style=for-the-badge&color=ff6a2b&labelColor=0b111b&label=release&cacheSeconds=3600)](https://github.com/x-mori/strinova-tracker-release/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/x-mori/strinova-tracker-release/total?style=for-the-badge&color=4d8dff&labelColor=0b111b)](https://github.com/x-mori/strinova-tracker-release/releases)
+[![Latest release](https://img.shields.io/github/v/release/morimelon/strinova-tracker-release?style=for-the-badge&color=ff6a2b&labelColor=0b111b&label=release&cacheSeconds=3600)](https://github.com/morimelon/strinova-tracker-release/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/morimelon/strinova-tracker-release/total?style=for-the-badge&color=4d8dff&labelColor=0b111b)](https://github.com/morimelon/strinova-tracker-release/releases)
 [![Platform](https://img.shields.io/badge/windows-10%20%7C%2011-8ab4ff?style=for-the-badge&labelColor=0b111b&logo=windows&logoColor=white)](#requirements)
 [![Price](https://img.shields.io/badge/price-free-22c99a?style=for-the-badge&labelColor=0b111b)](#install)
 
@@ -14,7 +14,7 @@ and turns them into a profile, a match history, full scoreboards and a round-by-
 It can also show what you're playing on your Discord status. Nothing is uploaded, and the game
 itself is never touched.
 
-### [⬇ Download the latest installer](https://github.com/x-mori/strinova-tracker-release/releases/latest)
+### [⬇ Download the latest installer](https://github.com/morimelon/strinova-tracker-release/releases/latest)
 
 </div>
 
@@ -139,7 +139,7 @@ turn it on in **Settings → Appearance → Show NOVA Impact**.
 
 ## Install
 
-1. Download **`StrinovaTracker-Setup-<version>.exe`** from the [latest release](https://github.com/x-mori/strinova-tracker-release/releases/latest).
+1. Download **`StrinovaTracker-Setup-<version>.exe`** from the [latest release](https://github.com/morimelon/strinova-tracker-release/releases/latest).
 2. Run it. It installs for your Windows user only, so no administrator rights are needed.
 3. Windows SmartScreen may warn about an unrecognized app, because the installer isn't code-signed.
    Click **More info → Run anyway**. You can check the file against the SHA-256 checksum in the release notes.
@@ -198,7 +198,7 @@ and no analytics. The only internet use:
 | [lihaohong6/Strinova-data](https://github.com/lihaohong6/Strinova-data) | map, rank and upgrade tables |
 | [stringify.gg](https://stringify.gg) | Challenge tier icons, downloaded once |
 | [images.weserv.nl](https://images.weserv.nl) | Discord loads the round character badge on your status through this image proxy |
-| [github.com](https://github.com/x-mori/strinova-tracker-release/releases) | checks for new versions (you can turn this off) and downloads the ones you choose to install |
+| [github.com](https://github.com/morimelon/strinova-tracker-release/releases) | checks for new versions (you can turn this off) and downloads the ones you choose to install |
 
 Live match tracking reads its screenshots in memory and never uploads them. The only thing it
 keeps is the small scoreboard icon of each character you play, saved on your PC so it can recognise
@@ -237,7 +237,7 @@ No. This repository hosts the official releases, the changelog and issue reports
 <details>
 <summary><b>I found a bug or have an idea</b></summary>
 
-Please [open an issue](https://github.com/x-mori/strinova-tracker-release/issues/new/choose).
+Please [open an issue](https://github.com/morimelon/strinova-tracker-release/issues/new/choose).
 The app's log, `%LOCALAPPDATA%\StrinovaTracker\tracker.log`, helps a lot with bugs.
 </details>
 
