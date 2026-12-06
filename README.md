@@ -20,12 +20,12 @@ itself is never touched.
 
 ---
 
-## What's new in 0.4.4
+## What's new in 0.4.5
 
-- **Status icons** in the theater: a pill for each buff and debuff that opens to show its timer, with **∞** for always-on passives.
-- **Effects and loadout tooltips:** click a player's status icons for each effect's skill, source and timer, or their skill, ultimate and melee icons for cooldowns, ultimate points and melee damage by body part.
-- **Withered HP** in the health bar, cooldown sweeps on skill icons, armor icons and who knocked a player down.
-- **Stacked avatars** for players who swapped characters, more varied player colours, wider pages and progress with time left while syncing.
+- **The Range on your Discord status**, with your kills and damage on the character badge.
+- **Spectating a match and watching replays**, with the map, the round and the score, and the watched player's character (and name) on the badge.
+- **Rank points** from the Career pages, like **Neutron II (+70)** and **Bronze III (4 stars · +17)**, and your name and level from the lobby.
+- **Picks up after a restart**, and the friends panel and chat box no longer count as party members.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
@@ -110,7 +110,8 @@ and can download your older replays the game still lists, so your history keeps 
 ### 💬 Discord status
 Shows *Playing Strinova* on your Discord profile with no setup: queue, mode and map, the round
 and score, your character's icon with kills, deaths and assists on hover, your name and level,
-your party size and a timer. Closing the window keeps the tracker in the system tray, so your
+your rank and its points, your party size and a timer. It also covers the Range, spectating a
+match and watching replays. Closing the window keeps the tracker in the system tray, so your
 status stays up.
 
 </td>
@@ -118,7 +119,8 @@ status stays up.
 
 ### 📡 Live match tracking <sub><sup>EXPERIMENTAL</sup></sub>
 Reads the game's screen while it's in front, from the lobby and character select through to the
-results, to fill in your Discord status as you play. It works in any client language. It's off by
+results, plus the Range, spectating, replays and your Career pages, to fill in your Discord status
+as you play. It works in any client language. It's off by
 default: turn it on in **Settings → Tracking**. The game needs to run borderless or windowed at 16:9.
 
 </td>
@@ -200,9 +202,11 @@ and no analytics. The only internet use:
 | [images.weserv.nl](https://images.weserv.nl) | Discord loads the round character badge on your status through this image proxy |
 | [github.com](https://github.com/morimelon/strinova-tracker-release/releases) | checks for new versions (you can turn this off) and downloads the ones you choose to install |
 
-Live match tracking reads its screenshots in memory and never uploads them. The only thing it
-keeps is the small scoreboard icon of each character you play, saved on your PC so it can recognise
-them later. Your Discord status goes only to the Discord app on your PC.
+Live match tracking reads its screenshots in memory and never uploads them. It keeps the small
+scoreboard icon of each character you play, so it can recognise them later, and what it last read
+(your queue, party size, name, level and rank points, and while you spectate a match, the players'
+names and characters in it), so a restart picks up where it left off. Both stay on your PC. Your
+Discord status goes only to the Discord app on your PC.
 
 ## Uninstall
 

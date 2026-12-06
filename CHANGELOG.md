@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.4.5: the Range, spectating, replays and your rank points on your Discord status
+
+### New
+
+- **The Range** on your Discord status: **Training · Range** and **Practicing**, with your kills and damage on the character badge, like **Mara · 27K · 5726 dmg**.
+- **Spectating a match:** **Spectating a Match** with the map, the round and the score, and the watched player's character and name on the badge.
+  - Each player's character is remembered for the match, so it still shows when they're knocked down or not holding their primary weapon.
+- **Watching a replay:** **Watching Replay** with the map, the round and the score, and the watched player's character on the badge. The line-up a replay opens with is recognised too.
+- **Rank points:** open **Career → Ranked** or **Challenge** once and the rank badge shows your points, like **Neutron II (+70)** or **Bronze III (4 stars · +17)**.
+  - Until then, or once a newer replay arrives, the Challenge stars and points come from your replays. Replays don't record ranked points.
+- **Your name and level** come from your card in the lobby, so a level-up shows straight away instead of after your next replay.
+  - Switching accounts follows the name on the card when the account is set to follow automatically. An account with no replays yet shows its own name and level.
+- **Character from your weapon:** when character select doesn't read your character's name, the signature weapon in your hands names it, in the Range or a match's buy phase.
+- **Picks up after a restart:** restarting the tracker while the game runs keeps your status, queue, party size, character and rank points, and the Discord timer keeps counting from when the game started.
+
+### Changed
+
+- **Rank badge:** shows the division and its points without the queue's name in front, like **Neutron II (+70)**.
+- **Training** shows on its own, whichever queue tab you opened the Range from.
+- **Party size** changes only once they hold for two frames, so the queue's start doesn't flash a full party.
+
+### Fixed
+
+- **Party size:** the friends panel and the chat box no longer count as players in your party.
+- **Spectating someone's match** no longer shows as your own match, and no longer takes the watched player's character as yours.
+- **Your own match** stays your match when you're knocked out and watching your team.
+- **The Range** no longer shows **Loading**.
+- **Replays** keep the map from their loading screen.
+- **Your level and rank points** no longer fall back to an older value when the lobby misreads a letter of your name.
+
 ## 0.4.4: status icons, effect and loadout tooltips, and Withered HP
 
 ### New
