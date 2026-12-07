@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.4.6: rank points after every match, half-time on your Discord status, and livelier loadouts
+
+### New
+
+- **Rank points after a match:** with live match tracking on, the screen after a ranked match is read for your rank, its Strinovium points and what the match earned, and the screen after a Challenge match for your division, stars and points. Both go straight to the rank badge on your Discord status.
+  - The Challenge tier comes from its trophy, and the division from the numeral on it.
+- **Points on the Profile:** the Ranked card fills your striped division with the Strinovium points read off the game's screen, with a chip for what your last match earned or cost, like **+21 Strinovium points last match**. The Challenge card shows the stars and points read off **Career → Challenge** or the screen after a Challenge match.
+  - They're used when they're newer than your latest replay, and the card says when they were read.
+  - They're kept while the game is closed.
+- **Refresh button** on the Profile's rank cards: draws the card again with what the game's screen has shown since, and says what it shows now.
+- **Guns Blazing** (theater): while Audrey's skill gun is in hand, it takes the primary weapon's row, with the skill's icon and the rounds left in its pool, instead of a bar of its own.
+- **Reload animation** (theater): three rounds animate beside the ammo count while a gun reloads, in place of the **Reloading** text.
+
+### Changed
+
+- **Ammo counts** (theater): the magazine counts down shot by shot, and counts up through a reload.
+- **Weapon switches** (theater): a new weapon in a row, from a switch, a buy or Guns Blazing, slides in.
+- **Deployables** (theater): their health bars, and the skill gun's pool in the loadout tooltip, ease like the health bar.
+- **Galatea's Wild Card** (theater) is drawn with no area, and its tooltip shows a **Global** range.
+
+### Fixed
+
+- **Character select** is no longer taken for the match: your Discord status says **Selecting Character** at the start and at half-time instead of a round and score, and the match carries on through half-time.
+- **Awakenings** (theater): a player's awakenings now show in rounds they spawned nothing in, such as when they went down early or never used their skill.
+
 ## 0.4.5: the Range, spectating, replays and your rank points on your Discord status
 
 ### New

@@ -20,12 +20,12 @@ itself is never touched.
 
 ---
 
-## What's new in 0.4.5
+## What's new in 0.4.6
 
-- **The Range on your Discord status**, with your kills and damage on the character badge.
-- **Spectating a match and watching replays**, with the map, the round and the score, and the watched player's character (and name) on the badge.
-- **Rank points** from the Career pages, like **Neutron II (+70)** and **Bronze III (4 stars · +17)**, and your name and level from the lobby.
-- **Picks up after a restart**, and the friends panel and chat box no longer count as party members.
+- **Rank points after a match:** the screens after ranked and Challenge matches are read for your rank and points, straight to your Discord status.
+- **Points on the Profile's rank cards**, with what your last match earned and a refresh button.
+- **Selecting Character at half-time** on your Discord status, instead of a round and score.
+- **Guns Blazing in the primary's row**, ammo that counts down shot by shot with an animated reload, and weapon switches that slide in.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
@@ -42,6 +42,7 @@ Current and peak **Ranked** and **Challenge** ranks on a whole-ladder strip, win
 KAST, first kills, multi-kills, plants and defuses. Top characters, maps and weapons, where your
 hits land (head / body / legs), and the people you play with and against. Click a player for a
 spider chart of their traits, their stats and your record together. Filter by mode and season.
+With live match tracking on, the rank cards also show the points read off the game's screen.
 
 </td>
 <td width="50%" valign="top">
@@ -119,7 +120,7 @@ status stays up.
 
 ### 📡 Live match tracking <sub><sup>EXPERIMENTAL</sup></sub>
 Reads the game's screen while it's in front, from the lobby and character select through to the
-results, plus the Range, spectating, replays and your Career pages, to fill in your Discord status
+results, plus the Range, spectating, replays, your Career pages and the rank screens after a match, to fill in your Discord status
 as you play. It works in any client language. It's off by
 default: turn it on in **Settings → Tracking**. The game needs to run borderless or windowed at 16:9.
 
@@ -230,6 +231,9 @@ Strinova's servers and can't be downloaded any more.
 
 Replays and the game's local files record your Ranked division but not the points inside it.
 The tracker shows your exact division on the ladder instead of guessing a number.
+
+With live match tracking on, it reads them off the game's screen instead, from **Career → Ranked** or
+the screen after a ranked match, for your Discord status and the Profile's Ranked card.
 </details>
 
 <details>
