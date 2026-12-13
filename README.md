@@ -1,198 +1,211 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.webp" alt="Strinova Tracker: stats, scoreboards and full round playback from the replays on your PC" width="100%">
+</p>
 
-<img src="assets/banner.png" alt="Strinova Tracker" width="100%">
+<p align="center">
+  <a href="https://github.com/morimelon/strinova-tracker-release/releases/latest"><img src="https://img.shields.io/github/v/release/morimelon/strinova-tracker-release?style=flat-square&color=ff6a2b&labelColor=0b111b&label=release&cacheSeconds=3600" alt="Latest release"></a>
+  <a href="https://github.com/morimelon/strinova-tracker-release/releases"><img src="https://img.shields.io/github/downloads/morimelon/strinova-tracker-release/total?style=flat-square&color=4d8dff&labelColor=0b111b" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/windows-10%20%7C%2011-8ab4ff?style=flat-square&labelColor=0b111b&logo=windows&logoColor=white" alt="Windows 10 or 11">
+  <img src="https://img.shields.io/badge/data-100%25%20local-22c99a?style=flat-square&labelColor=0b111b" alt="100% local data">
+  <img src="https://img.shields.io/badge/price-free-ffb36b?style=flat-square&labelColor=0b111b" alt="Free">
+</p>
 
-<br>
+<p align="center">
+  <b>Your Strinova matches, decoded.</b><br>
+  Strinova Tracker reads the replays the game already saves on your PC and turns them into a profile,<br>
+  full scoreboards and a round-by-round 2D theater. Nothing is uploaded, and the game is never touched.
+</p>
 
-[![Latest release](https://img.shields.io/github/v/release/morimelon/strinova-tracker-release?style=for-the-badge&color=ff6a2b&labelColor=0b111b&label=release&cacheSeconds=3600)](https://github.com/morimelon/strinova-tracker-release/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/morimelon/strinova-tracker-release/total?style=for-the-badge&color=4d8dff&labelColor=0b111b)](https://github.com/morimelon/strinova-tracker-release/releases)
-[![Platform](https://img.shields.io/badge/windows-10%20%7C%2011-8ab4ff?style=for-the-badge&labelColor=0b111b&logo=windows&logoColor=white)](#requirements)
-[![Price](https://img.shields.io/badge/price-free-22c99a?style=for-the-badge&labelColor=0b111b)](#install)
+<p align="center">
+  <a href="https://github.com/morimelon/strinova-tracker-release/releases/latest"><b>⬇ Download the latest installer</b></a>
+</p>
 
-**A desktop stats tracker for Strinova.** It reads the match replays the game saves on your PC
-and turns them into a profile, a match history, full scoreboards and a round-by-round 2D theater.
-It can also show what you're playing on your Discord status. Nothing is uploaded, and the game
-itself is never touched.
-
-### [⬇ Download the latest installer](https://github.com/morimelon/strinova-tracker-release/releases/latest)
-
-</div>
+<p align="center">
+  <a href="#-features">Features</a> ·
+  <a href="#-a-quick-tour">Tour</a> ·
+  <a href="#-themes">Themes</a> ·
+  <a href="#-install">Install</a> ·
+  <a href="#%EF%B8%8F-anti-cheat-safety">Anti-cheat safety</a> ·
+  <a href="#-privacy">Privacy</a> ·
+  <a href="#-faq">FAQ</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
 
 ---
 
-## What's new in 0.4.6
+## 🆕 What's new in 0.4.7
 
-- **Rank points after a match:** the screens after ranked and Challenge matches are read for your rank and points, straight to your Discord status.
-- **Points on the Profile's rank cards**, with what your last match earned and a refresh button.
-- **Selecting Character at half-time** on your Discord status, instead of a round and score.
-- **Guns Blazing in the primary's row**, ammo that counts down shot by shot with an animated reload, and weapon switches that slide in.
+- **Two new themes:** **Manga**, ink on paper with screentone and speed lines, and **Blueprint**, a drafting grid in white ink and safety orange.
+- **Rank on every match:** the match list shows the rank each Ranked and Challenge match was played at, with the points it earned or cost.
+- **More on each map:** every area of a map shows your average kill range, your top weapon there and what killed you most.
+- **Mode-aware Profile:** Escort shows your push and block time, Conquest your hold time, and Team Arena and Team Deathmatch your bullets fired.
+- **Smoother everywhere:** the match list scrolls smoothly again, toasts slide in and can be swiped away, and updates install silently and reopen the app.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
----
-
-## Features
+## ✨ Features
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Profile
-Current and peak **Ranked** and **Challenge** ranks on a whole-ladder strip, win rate, K/D, ADR,
-KAST, first kills, multi-kills, plants and defuses. Top characters, maps and weapons, where your
-hits land (head / body / legs), and the people you play with and against. Click a player for a
-spider chart of their traits, their stats and your record together. Filter by mode and season.
-With live match tracking on, the rank cards also show the points read off the game's screen.
-
-</td>
-<td width="50%" valign="top">
-
-### 🗂️ Match history
-Every archived match grouped by day, with result, score, map, character and K/D/A.
-Filter by mode, map, character or achievement. Overtime matches are tagged.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🏆 Full scoreboards
-Score, K / knock-downs / D / A, ADR, damage, headshot hits, first kills and deaths, multi-kills
-and KAST for all ten players, plus the game's Skill and Synergy pages, for the full game or any
-half. With ranks, characters played, team average ranks and achievements such as clutches and aces.
-
-</td>
-<td valign="top">
-
-### 🎯 Performance and duels
-One player's match in depth: damage dealt and taken against each opponent, the weapons and
-skills used, an Attack / Defense split, stats per character, and the team-vs-team kill matrix.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🎬 Round theater
-Replay any round on the minimap: player positions and trails, HP and armor, weapons, ammo and
-reloads, the gun or grenade in hand, grenade and skill areas, awakenings, bomb carrier, plant and
-defuse countdowns, revives, buffs and debuffs, and a timed kill feed. Turn on floating damage numbers
-and duel lines. Scrub, change speed, zoom, rotate the map, follow a player or go full screen. The Rounds
-tab plays each round beside its scoreboard, with match totals up to any round and the round clock.
-
-</td>
-<td valign="top">
-
-### 💰 Economy
-Each team's bank, loadout value and spending per round, plus every player's credits and the
-upgrades they bought.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🗺️ Maps and characters
-Every map with its minimap, optional callouts, and a heatmap of where you get kills and where you
-die. Character pages show art, skills and awakenings from the Strinova Wiki next to your own stats.
-
-</td>
-<td valign="top">
-
-### 📦 Replay archive
-The game only keeps its 50 newest replays. The tracker copies every new one into its own archive
-and can download your older replays the game still lists, so your history keeps growing.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 💬 Discord status
-Shows *Playing Strinova* on your Discord profile with no setup: queue, mode and map, the round
-and score, your character's icon with kills, deaths and assists on hover, your name and level,
-your rank and its points, your party size and a timer. It also covers the Range, spectating a
-match and watching replays. Closing the window keeps the tracker in the system tray, so your
-status stays up.
-
-</td>
-<td valign="top">
-
-### 📡 Live match tracking <sub><sup>EXPERIMENTAL</sup></sub>
-Reads the game's screen while it's in front, from the lobby and character select through to the
-results, plus the Range, spectating, replays, your Career pages and the rank screens after a match, to fill in your Discord status
-as you play. It works in any client language. It's off by
-default: turn it on in **Settings → Tracking**. The game needs to run borderless or windowed at 16:9.
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Profile</h3>
+      Current and peak <b>Ranked</b> and <b>Challenge</b> ranks, win rate, K/D, ADR, KAST, first kills and multi-kills. Your top characters, maps and weapons, where your hits land, and the people you play with and against. Click any stat for its history.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗂️ Match history</h3>
+      Every match grouped by day, with result, score, character, K/D/A and the rank it was played at. Filter by mode, season, map, character, achievement or date.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🏆 Full scoreboards</h3>
+      All ten players' score, kills, knock-downs, ADR, damage, headshots, first kills and KAST, for the full game or either half, with ranks and achievements like clutches and aces.
+    </td>
+    <td valign="top">
+      <h3>🎯 Performance and duels</h3>
+      One player's match in depth: damage against each opponent, weapons and skills used, an Attack / Defense split and the team-vs-team kill matrix.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🎬 Round theater</h3>
+      Replay any round on the minimap with positions, health, weapons, ammo, grenades, skills, awakenings, the bomb and a timed kill feed. Scrub, zoom, rotate, follow a player or go full screen.
+    </td>
+    <td valign="top">
+      <h3>💰 Economy</h3>
+      Each team's bank, loadout value and spending per round, plus every player's credits and the upgrades they bought.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🗺️ Maps and characters</h3>
+      A heatmap of where you get kills and where you die, how your fights go in each area, and character pages with art, skills and awakenings beside your own stats.
+    </td>
+    <td valign="top">
+      <h3>📦 Replay archive</h3>
+      The game only keeps its 50 newest replays. The tracker archives every new one and can download older replays the game still lists, so your history keeps growing.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>💬 Discord status</h3>
+      <i>Playing Strinova</i> on your profile with no setup: queue, mode, map, round and score, your character with your K/D/A, your rank and its points, and your party size.
+    </td>
+    <td valign="top">
+      <h3>📡 Live match tracking <sup>experimental</sup></h3>
+      Reads the game's screen while it's in front, from the lobby to the results, to fill in your Discord status and your rank points. Off by default: <b>Settings → Tracking</b>.
+    </td>
+  </tr>
 </table>
 
-### ✨ NOVA Impact <sub><sup>EXPERIMENTAL</sup></sub>
+<p align="center">
+  <img src="assets/theater-hero.webp" alt="The round theater replaying a round on the minimap with both teams' cards and the kill feed" width="100%">
+</p>
 
-An optional per-round impact score in Momentum Units (MU), built from kills, trades, objectives,
-utility and round outcomes. Each match earns an animated tier emblem. It's off by default:
-turn it on in **Settings → Appearance → Show NOVA Impact**.
+## 🧭 A quick tour
 
-<div align="center">
-<img src="assets/nova-emblems.svg" alt="NOVA Impact tiers: Eclipse, Spark, Pulse, Surge, Radiant and Supernova" width="100%">
-</div>
+<p align="center">
+  <img src="assets/screens/profile.webp" alt="The Profile page with rank cards, overview stats and recent matches" width="100%">
+</p>
+
+<details open>
+<summary><b>Match history</b>: every match by day, with filters and the rank each was played at</summary>
+<br>
+<img src="assets/screens/matches.webp" alt="The match history page" width="100%">
+</details>
+
+<details>
+<summary><b>Scoreboard</b>: all ten players, the round timeline and each half</summary>
+<br>
+<img src="assets/screens/scoreboard.webp" alt="A match scoreboard" width="100%">
+</details>
+
+<details>
+<summary><b>Performance</b>: one player's match, round by round</summary>
+<br>
+<img src="assets/screens/performance.webp" alt="The Performance tab" width="100%">
+</details>
+
+<details>
+<summary><b>Rounds</b>: each round playing beside its scoreboard and kill feed</summary>
+<br>
+<img src="assets/screens/rounds.webp" alt="The Rounds tab" width="100%">
+</details>
+
+<details>
+<summary><b>Theater</b>: the full-screen round player</summary>
+<br>
+<img src="assets/screens/theater.webp" alt="The round theater" width="100%">
+</details>
+
+<details>
+<summary><b>Maps</b>: where you fight, and how it goes in each area</summary>
+<br>
+<img src="assets/screens/map.webp" alt="A map page with its heatmap" width="100%">
+</details>
+
+<details>
+<summary><b>Characters</b>: art, skills and awakenings beside your stats</summary>
+<br>
+<img src="assets/screens/character.webp" alt="A character page" width="100%">
+</details>
+
+<sub>Screenshots use made-up player names.</sub>
+
+## 🎨 Themes
+
+Six looks, each with its own colours, background and fonts. Pick one in **Settings → Appearance → Theme**.
+
+<p align="center">
+  <img src="assets/themes.webp" alt="The Standard, Aesthetic, Futuristic, Pixel, Manga and Blueprint themes" width="100%">
+</p>
+
+## ⚡ NOVA Impact <sup>experimental</sup>
+
+An optional per-round impact score in Momentum Units (MU), built from kills, trades, objectives, utility and round outcomes. Each match earns an animated tier emblem. Off by default: **Settings → Appearance → Show NOVA Impact**.
+
+<p align="center">
+  <img src="assets/nova-emblems.svg" alt="NOVA Impact tiers: Eclipse, Spark, Pulse, Surge, Radiant and Supernova" width="100%">
+</p>
 
 ---
 
-## Install
+## 📥 Install
 
 1. Download **`StrinovaTracker-Setup-<version>.exe`** from the [latest release](https://github.com/morimelon/strinova-tracker-release/releases/latest).
 2. Run it. It installs for your Windows user only, so no administrator rights are needed.
-3. Windows SmartScreen may warn about an unrecognized app, because the installer isn't code-signed.
-   Click **More info → Run anyway**. You can check the file against the SHA-256 checksum in the release notes.
+3. If Windows SmartScreen warns about an unrecognized app, click **More info → Run anyway**. The installer isn't code-signed; you can check it against the SHA-256 checksum in the release notes.
 
-From 0.2.3 on, the tracker lets you know when a new version is out and can update itself:
-click the reminder, or use **Settings → Updates**.
+The app tells you when a new version is out and can update itself: click the reminder, or use **Settings → Updates**.
 
-### Requirements
-
-- Windows 10 or 11, 64-bit
-- [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), which Windows 11 already includes
-- Strinova installed on the same PC
+**Requirements:** Windows 10 or 11 (64-bit), the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) (already part of Windows 11), and Strinova on the same PC.
 
 ### Getting started
 
-1. Open Strinova Tracker. It finds the game's `Saved` folder automatically. If you moved it,
-   set it in **Settings → Strinova Saved folder**. On first launch it also downloads character, map
-   and item data from the Strinova Wiki, which takes a few minutes.
-2. Play. To get a replay for a match, download it from the match history in-game. The tracker
-   picks up new replays within a minute or so.
-3. Your accounts are detected from the replay file names. Switch between them in **Settings**.
+1. **Open Strinova Tracker.** It finds the game's `Saved` folder on its own. If you moved it, set it in **Settings → Data & storage**. The first launch also downloads character, map and item data from the Strinova Wiki, which takes a few minutes.
+2. **Play.** To get a replay for a match, download it from the match history in-game. New replays show up within a minute or so.
+3. **Switch accounts** in **Settings → Accounts**. They're detected from the replay file names.
 
 > [!NOTE]
-> Stats only cover matches that have a replay on your PC. The game doesn't keep a replay for every match.
+> Stats only cover matches with a replay on your PC. The game doesn't keep a replay for every match.
 
----
+## 🛡️ Anti-cheat safety
 
-## Anti-cheat safety
+Strinova Tracker **never** opens, reads, writes or injects into the game process, and never touches game memory or network traffic. It only:
 
-Strinova Tracker is built to stay out of the anti-cheat's way. It **never** opens, reads, writes
-or injects into the game process, and never touches game memory or the game's network traffic.
-
-It only:
-
-- reads replay files and the game's settings save file (for its list of replay download links)
-- takes the Windows process list, the same thing Task Manager shows, to see whether the game is running
-- reads the Windows UDP connection table, which is OS-wide like `netstat`, for the optional "in a match" indicator
-- with live match tracking on, takes a screenshot of the game window from the desktop, the same capture
-  PrintScreen makes. There are no hooks, overlays or injected code
-- talks to the Discord desktop app over Discord's standard local Rich Presence connection
-- downloads your own replays from Strinova's replay server, public game data and icons, and its own updates from GitHub
+- 📁 reads replay files and the game's settings save (for its list of replay download links)
+- 🗒️ checks the Windows process list, like Task Manager, to see whether the game is running
+- 🔌 reads the Windows UDP connection table, like `netstat`, for the optional "in a match" indicator
+- 🖼️ with live match tracking on, screenshots the game window from the desktop, the same capture PrintScreen makes, with no hooks, overlays or injected code
+- 💬 talks to the Discord app through Discord's standard local Rich Presence connection
+- 🌐 downloads your own replays, public game data and icons, and its own updates
 
 > [!IMPORTANT]
-> This is a fan-made tool, provided as is. No third-party tool can promise how a game's anti-cheat
-> will behave, so use it at your own risk. See the [terms](TERMS.md).
+> This is a fan-made tool, provided as is. No third-party tool can promise how a game's anti-cheat will behave, so use it at your own risk. See the [terms](TERMS.md).
 
-## Privacy
+## 🔒 Privacy
 
-Everything stays on your PC in `%LOCALAPPDATA%\StrinovaTracker`. There are no accounts, no telemetry
-and no analytics. The only internet use:
+Everything stays on your PC in `%LOCALAPPDATA%\StrinovaTracker`. No accounts, no telemetry, no analytics. The only internet use:
 
 | Where | Why |
 | --- | --- |
@@ -200,72 +213,62 @@ and no analytics. The only internet use:
 | [strinova.org](https://strinova.org/wiki/) | character, map, weapon and rank data and art |
 | [lihaohong6/Strinova-data](https://github.com/lihaohong6/Strinova-data) | map, rank and upgrade tables |
 | [stringify.gg](https://stringify.gg) | Challenge tier icons, downloaded once |
-| [images.weserv.nl](https://images.weserv.nl) | Discord loads the round character badge on your status through this image proxy |
-| [github.com](https://github.com/morimelon/strinova-tracker-release/releases) | checks for new versions (you can turn this off) and downloads the ones you choose to install |
+| [images.weserv.nl](https://images.weserv.nl) | Discord loads the character badge on your status through this image proxy |
+| [github.com](https://github.com/morimelon/strinova-tracker-release/releases) | checks for new versions (you can turn this off) and downloads the ones you install |
 
-Live match tracking reads its screenshots in memory and never uploads them. It keeps the small
-scoreboard icon of each character you play, so it can recognise them later, and what it last read
-(your queue, party size, name, level and rank points, and while you spectate a match, the players'
-names and characters in it), so a restart picks up where it left off. Both stay on your PC. Your
-Discord status goes only to the Discord app on your PC.
+Live match tracking reads its screenshots in memory and never uploads them. It keeps a small icon of each character you play, so it can recognise them later, and what it last read (your queue, party size, name, level and rank points, and the players in a match you spectate), so a restart picks up where it left off. Your Discord status only goes to the Discord app on your PC.
 
-## Uninstall
+## 🗑️ Uninstall
 
-Remove it from **Windows Settings → Apps**. Your archive and settings stay in
-`%LOCALAPPDATA%\StrinovaTracker`. Delete that folder to remove them too.
+Remove it in **Windows Settings → Apps**. Your archive and settings stay in `%LOCALAPPDATA%\StrinovaTracker`; delete that folder to remove them too.
 
 ---
 
-## FAQ
+## ❓ FAQ
 
 <details>
 <summary><b>Some of my matches are missing</b></summary>
+<br>
 
-The tracker can only read matches that have a replay file. Download the replay from the in-game
-match history and it will appear shortly. Replays older than about 30 days are deleted from
-Strinova's servers and can't be downloaded any more.
+The tracker can only read matches that have a replay. Download the replay from the in-game match history and it appears shortly. Strinova deletes replays from its servers after about 30 days.
 </details>
 
 <details>
 <summary><b>Why can't I see my Strinovium points?</b></summary>
+<br>
 
-Replays and the game's local files record your Ranked division but not the points inside it.
-The tracker shows your exact division on the ladder instead of guessing a number.
-
-With live match tracking on, it reads them off the game's screen instead, from **Career → Ranked** or
-the screen after a ranked match, for your Discord status and the Profile's Ranked card.
+Replays record your Ranked division but not the points inside it, so the Profile shows your exact division on the ladder instead of guessing. With live match tracking on, the points are read off the game's screen, from **Career → Ranked** or the screen after a ranked match.
 </details>
 
 <details>
 <summary><b>Is the source code available?</b></summary>
+<br>
 
 No. This repository hosts the official releases, the changelog and issue reports.
 </details>
 
 <details>
 <summary><b>I found a bug or have an idea</b></summary>
+<br>
 
-Please [open an issue](https://github.com/morimelon/strinova-tracker-release/issues/new/choose).
-The app's log, `%LOCALAPPDATA%\StrinovaTracker\tracker.log`, helps a lot with bugs.
+Please [open an issue](https://github.com/morimelon/strinova-tracker-release/issues/new/choose). The app's log, `%LOCALAPPDATA%\StrinovaTracker\tracker.log`, helps a lot with bugs.
 </details>
 
----
-
-## Credits
+## 🙏 Credits
 
 - [Strinova Wiki](https://strinova.org/wiki/): character, map, weapon and item data and art. Wiki text is CC BY-SA 4.0.
 - [lihaohong6/Strinova-data](https://github.com/lihaohong6/Strinova-data): the game tables the wiki is built from.
 - [stringify.gg](https://stringify.gg): Challenge tier icons.
 - [StrinovaHUB](https://strinovahub.com/): inspiration for the round theater.
-- [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) and [Inter](https://rsms.me/inter/) fonts, and for the themes [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Nunito](https://fonts.google.com/specimen/Nunito), [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic), [Orbitron](https://fonts.google.com/specimen/Orbitron), [Exo 2](https://fonts.google.com/specimen/Exo+2) and [M PLUS 1](https://fonts.google.com/specimen/M+PLUS+1), all under the SIL Open Font License.
-
-<div align="center">
+- Fonts, all under the SIL Open Font License: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) and [Inter](https://rsms.me/inter/), and for the themes [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Nunito](https://fonts.google.com/specimen/Nunito), [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic), [Orbitron](https://fonts.google.com/specimen/Orbitron), [Exo 2](https://fonts.google.com/specimen/Exo+2), [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P), [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans), [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One), [M PLUS 1](https://fonts.google.com/specimen/M+PLUS+1), [Major Mono Display](https://fonts.google.com/specimen/Major+Mono+Display) and [Martian Mono](https://fonts.google.com/specimen/Martian+Mono).
 
 <br>
 
-Made by **Fujimori** · [fujiverse.dev](https://fujiverse.dev)
+<p align="center">
+  Made by <b>Fujimori</b> · <a href="https://fujiverse.dev">fujiverse.dev</a>
+</p>
 
-<sub>Strinova Tracker is unofficial and isn't made, endorsed or supported by iDreamSky, the Strinova
-developers or the Strinova Wiki. Strinova and all related names, characters, art and logos belong to their owners.</sub>
-
-</div>
+<p align="center"><sub>
+  Strinova Tracker is unofficial and isn't made, endorsed or supported by iDreamSky, the Strinova developers or the Strinova Wiki.<br>
+  Strinova and all related names, characters, art and logos belong to their owners.
+</sub></p>
