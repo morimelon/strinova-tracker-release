@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.4.7: manga and blueprint themes, the rank of every match, and a smoother app
+
+### New
+
+- **Manga and Blueprint themes:** Manga is a printed page, ink on paper with screentone dots, inked panels, speed lines and one red spot colour. Blueprint is a drafting grid in white ink and safety orange. Each draws its own record knot and last-20 marks. Pick one in **Settings → Appearance → Theme**.
+- **Rank on every match:** the match list shows the tier each Ranked and Challenge match was played at, with a pill for the points it earned or cost.
+  - The points come from the screen after the match, with live match tracking on. For Challenge, they're otherwise worked out from your next Challenge replay, and the pill is dashed.
+- **More on each map:** every area under **Fights by area** shows your average kill range, your top weapon there and what killed you most.
+- **A tile for each mode** on the Profile, in place of damage per round: Escort shows your push and block time one above the other, Conquest your hold time, and Team Arena and Team Deathmatch your bullets fired.
+- **The last 14 days:** wins, losses, matches, win rate, round win rate, rounds and time played chart one point per day over the last 14 days in their stat details, instead of one per match.
+- **Every font in one place:** the Credits page has one **Fonts** card that opens every theme's fonts, each shown in its own typeface.
+
+### Changed
+
+- **Updates** from the app install silently and reopen it, and the app starts faster.
+- **Toasts** slide in from the right and can be swiped left or right to dismiss them.
+- **The sync pill** only shows while there are replays to sync, sliding in from the right.
+- **Encounters** list your top 20 teammates and opponents, up from 12.
+- **Filters** on the match list have icons for season, map, character and achievements.
+- **Score so far** (Rounds tab) holds the score from before the round until its replay reaches the end of the round, where the round is decided.
+- **Removing an imported match** (Viewer): hover its win/loss line, which widens into the remove button.
+- **Round arrows** (theater) only show when the rounds don't fit, and the rounds no longer show a scrollbar.
+- **Settings** drops its status tiles, and shows the version beside **About**.
+- **Maddelena's awakening** bursts fold into one kill feed row, **Reiichi's Dawn's Insight** stays where it was cast, and turning arrows turn more smoothly (theater).
+
+### Fixed
+
+- **Match list scrolling** is smooth again with many matches loaded.
+- **Bullets fired** are now counted in Team Arena and Team Deathmatch, where they always read 0.
+- **Theater stutter** in the detailed layout.
+- **Theater's top bar** no longer jitters when switching layouts, and the round arrows show the same on every round.
+- **The Rounds tab's scoreboard** no longer slides under the minimap on smaller windows.
+- **Planted the bomb** in the kill feed no longer runs into the row's edge.
+
 ## 0.4.6: rank points after every match, half-time on your Discord status, and livelier loadouts
 
 ### New
