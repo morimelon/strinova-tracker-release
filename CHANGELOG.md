@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.4.8: achievement icons and rarer tiers, hit accuracy, and skill energy in the theater
+
+### New
+
+- **Achievement icons:** every achievement has its own icon. The match list and scoreboard show the first few as icons, and each slides open to its name when you point at it.
+- **Rarer tiers:** earning an achievement again in the same match lifts it to a rarer tier, so one **3K** is common and four are mythical. **Perfect KAST** is now rare.
+- **A new achievement guide:** one tab per mode, with every achievement's tiers and the estimated chance of reaching each one in a match.
+- **TVP** (Team Deathmatch): the third-placed team's top player gets a tag of their own, beside MVP and SVP.
+- **Hit accuracy:** the share of bullets fired that hit an enemy, for every player in the **Performance** tab, and round by round on the theater's player cards.
+- **Skill energy bars** (theater): a third bar under health and armor for characters who run on energy, heat or charge, in their own colour: Audrey, Yugiri, Eika, Leona, Chiyo, Nora, Meredith, and Ming with his third awakening.
+  - Leona's has a diamond for each of her five blocks, and Audrey's turns from green to yellow to red as she nears overheating.
+- **Device status** (theater): a dot on the map and a line in the tooltip say whether a trap, turret or other device is idle, activated, scanned or disabled, and ones that can't be broken are marked **Indestructible**.
+- **Duel lines from devices** (theater): a skill device hurting someone draws its own line to them, with the damage it has dealt.
+- **Ultimate charges** (theater): Eika's and Audrey's ultimates show how many charges are left, and the kill feed counts the ones fired.
+
+### Changed
+
+- **The bomb panel** (theater) closes up smoothly when a plant or defuse finishes, and the defuser's avatar glides onto the bomb.
+- **Ultimates that buff their caster** (theater), like Ming's and Bai Mo's, show their icon beside the avatar, and Bai Mo glitches out on the map while his is on.
+- **Armor upgrades** (theater) use the game's own icon, glowing gold for heavy armor and purple for fast-regen light armor.
+- **Highest values** in the Profile's stat details rank your best days for matches, wins, losses and win rate, and clicking a day opens its matches.
+- **Sync and live tracking tooltips** are redrawn: replay downloads show their progress, steps and time left, and live tracking draws the screen it sees as a card over the map's art.
+- **Selected achievements** stay at the top of the match list's achievement filter, so they're easy to clear.
+
+### Fixed
+
+- **Devices placed before a round starts** (theater) now show on the map.
+- **Eika's third awakening** is no longer missed in some replays, and her **Purgatory** closes in and shows which way it was cast (theater).
+- **Celestia's Astral Gate** and **Galatea's decoys** no longer count more than once in the kill feed for a single use.
+
+### Note
+
+- Your matches are read again once the first time you open 0.4.8, for the energy bars, device statuses and hit accuracy. It can take a few minutes, and the app stays usable while it runs.
+
 ## 0.4.7: manga and blueprint themes, the rank of every match, and a smoother app
 
 ### New

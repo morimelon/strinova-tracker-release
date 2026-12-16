@@ -33,13 +33,13 @@
 
 ---
 
-## 🆕 What's new in 0.4.7
+## 🆕 What's new in 0.4.8
 
-- **Two new themes:** **Manga**, ink on paper with screentone and speed lines, and **Blueprint**, a drafting grid in white ink and safety orange.
-- **Rank on every match:** the match list shows the rank each Ranked and Challenge match was played at, with the points it earned or cost.
-- **More on each map:** every area of a map shows your average kill range, your top weapon there and what killed you most.
-- **Mode-aware Profile:** Escort shows your push and block time, Conquest your hold time, and Team Arena and Team Deathmatch your bullets fired.
-- **Smoother everywhere:** the match list scrolls smoothly again, toasts slide in and can be swiped away, and updates install silently and reopen the app.
+- **Achievements, redone:** every one has its own icon, earning it again in a match lifts it to a rarer tier, and a new guide shows the chance of each.
+- **Hit accuracy:** how many of the bullets fired hit an enemy, for every player in a match and round by round in the theater.
+- **Skill energy in the theater:** a third bar for characters who run on energy, heat or charge, like Audrey's heat and Leona's five blocks.
+- **Devices that tell you more:** see whether a trap or turret is idle, activated or disabled, and who it's hurting.
+- **Ultimate charges:** Eika's and Audrey's ultimates count down the charges they have left.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
