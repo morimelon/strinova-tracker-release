@@ -39,6 +39,7 @@
 - **Every shot in the theater:** a new layer draws each gunshot, and fire modes and scopes are icons on the gun.
 - **Faster and smoother:** no more freezing in the first seconds, smooth wheel scrolling, and a loading panel with your main's emotes.
 - **Live tracking that keeps up:** it reads while other windows cover the game on Windows 11, and names who you're watching in a replay.
+- **A welcome screen for new players:** the steps to your first match, and one button to import the replays you already have.
 - **A Discord status you can trust:** Ranked shows its round and score again, and opening the tracker mid-match works.
 
 See the [changelog](CHANGELOG.md) for everything in this update.

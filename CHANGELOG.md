@@ -11,6 +11,7 @@
 - **Replay and spectating names:** live tracking names who you're watching. In a replay, one press of **TAB** is enough for it to learn all ten players with their K/D/A, and it follows whoever you switch to from then on.
 - **Sortable Economy tables:** click any column to sort it, each team on its own, with the sorted column tinted.
 - **A loading panel** in the middle of the window replaces the bar at the top, with emotes of the character you play most.
+- **A welcome screen** greets new players until their first match is read. It has the steps to get a replay in, whether the game's folder was found, and a button to import the replays already there.
 
 ### Changed
 
