@@ -33,13 +33,13 @@
 
 ---
 
-## 🆕 What's new in 0.4.8
+## 🆕 What's new in 0.4.9
 
-- **Achievements, redone:** every one has its own icon, earning it again in a match lifts it to a rarer tier, and a new guide shows the chance of each.
-- **Hit accuracy:** how many of the bullets fired hit an enemy, for every player in a match and round by round in the theater.
-- **Skill energy in the theater:** a third bar for characters who run on energy, heat or charge, like Audrey's heat and Leona's five blocks.
-- **Devices that tell you more:** see whether a trap or turret is idle, activated or disabled, and who it's hurting.
-- **Ultimate charges:** Eika's and Audrey's ultimates count down the charges they have left.
+- **Head-to-head:** click an opponent in the Performance tab for every fight between the two of you, played on a zoomed-in piece of the map.
+- **Every shot in the theater:** a new layer draws each gunshot, and fire modes and scopes are icons on the gun.
+- **Faster and smoother:** no more freezing in the first seconds, smooth wheel scrolling, and a loading panel with your main's emotes.
+- **Live tracking that keeps up:** it reads while other windows cover the game on Windows 11, and names who you're watching in a replay.
+- **A Discord status you can trust:** Ranked shows its round and score again, and opening the tracker mid-match works.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
@@ -63,7 +63,7 @@ See the [changelog](CHANGELOG.md) for everything in this update.
     </td>
     <td valign="top">
       <h3>🎯 Performance and duels</h3>
-      One player's match in depth: damage against each opponent, weapons and skills used, an Attack / Defense split and the team-vs-team kill matrix.
+      One player's match in depth: every fight against each opponent on the map, weapons and skills used, an Attack / Defense split and the team-vs-team kill matrix.
     </td>
   </tr>
   <tr>
@@ -73,7 +73,7 @@ See the [changelog](CHANGELOG.md) for everything in this update.
     </td>
     <td valign="top">
       <h3>💰 Economy</h3>
-      Each team's bank, loadout value and spending per round, plus every player's credits and the upgrades they bought.
+      Each team's bank, loadout value and spending per round in sortable tables, plus every player's credits and the upgrades they bought.
     </td>
   </tr>
   <tr>
@@ -93,7 +93,7 @@ See the [changelog](CHANGELOG.md) for everything in this update.
     </td>
     <td valign="top">
       <h3>📡 Live match tracking <sup>experimental</sup></h3>
-      Reads the game's screen while it's in front, from the lobby to the results, to fill in your Discord status and your rank points. Off by default: <b>Settings → Tracking</b>.
+      Reads the game's screen, from the lobby to the results, to fill in your Discord status and your rank points. Off by default: <b>Settings → Tracking</b>.
     </td>
   </tr>
 </table>
@@ -196,7 +196,7 @@ Strinova Tracker **never** opens, reads, writes or injects into the game process
 - 📁 reads replay files and the game's settings save (for its list of replay download links)
 - 🗒️ checks the Windows process list, like Task Manager, to see whether the game is running
 - 🔌 reads the Windows UDP connection table, like `netstat`, for the optional "in a match" indicator
-- 🖼️ with live match tracking on, screenshots the game window from the desktop, the same capture PrintScreen makes, with no hooks, overlays or injected code
+- 🖼️ with live match tracking on, screenshots the game window: from the desktop, the same capture PrintScreen makes, or with Windows' own window capture, as streaming apps use, while other windows cover it. No hooks, overlays or injected code
 - 💬 talks to the Discord app through Discord's standard local Rich Presence connection
 - 🌐 downloads your own replays, public game data and icons, and its own updates
 

@@ -1,5 +1,44 @@
 # Changelog
 
+## 0.4.9: head-to-head fights, every shot in the theater, and a faster, smoother app
+
+### New
+
+- **Head-to-head** (Performance tab): click an opponent to see the damage each way in every round and every fight between the two, with its weapons, distance and outcome. Each fight plays on a zoomed-in piece of the map, with both players' positions, health and view cones.
+- **Shots** (theater): a new map layer draws every gunshot, as a bright line to whoever it hit or a short one where the player was facing when it missed. Off by default, in the theater's layers.
+- **Fire modes and scopes as icons** (theater): they sit on the gun in place of text, and pointing at them lists every mode and zoom level with the current one lit.
+  - Whisperwind's explosive bolt counts up to ready on a ten-step bar.
+- **Replay and spectating names:** live tracking names who you're watching. In a replay, one press of **TAB** is enough for it to learn all ten players with their K/D/A, and it follows whoever you switch to from then on.
+- **Sortable Economy tables:** click any column to sort it, each team on its own, with the sorted column tinted.
+- **A loading panel** in the middle of the window replaces the bar at the top, with emotes of the character you play most.
+
+### Changed
+
+- **The first seconds after opening** no longer freeze or stutter, as art, fonts and graphics are kept between launches. The first launch after updating still builds them once.
+- **Scrolling** with the mouse wheel glides smoothly.
+- **Live tracking** keeps reading while other windows cover the game (Windows 11), and says when it's paused because the game is minimized.
+- **Characters** are recognised from the portrait at the bottom left too, so a sidearm or melee weapon in hand no longer hides who's being played.
+- **Opening the tracker mid-match** works out the queue from the rounds to win, picks the same match back up after a restart, and takes nothing over from an older one.
+- **Party size** on the Discord status shows 1 of 5 until your lobby has been read.
+- **Ming's and Celestia's ultimates** (theater) say how much extra HP they gave in their tooltip on the map.
+- **Clicking a player** on the Rounds or Replay tab's scoreboard opens their performance page.
+- **Sort arrows** roll smoothly, turn over when the order flips, and sit right beside their label.
+- **The weapon list** (Performance tab) shows as many rows as a team has players and scrolls for the rest.
+
+### Fixed
+
+- **"Ranked: Ranked"** on the Discord status now reads **Ranked: Demolition**, with the round and score that went missing with it.
+- **Going back to the match list** lands on the match you opened, also after loading more.
+- **Sorting a table** no longer moves the page.
+- **Dragging the top bar** while the window is maximized or full screen no longer slides it off the screen's edges.
+- **The round timer** is read during its last ten seconds, when it turns red.
+- **Reiichi** is recognised by live tracking from the weapon in hand.
+- **The NOVA Impact round popup's** labels fit in the Blueprint theme.
+
+### Note
+
+- Your matches are read again once the first time you open 0.4.9, for the new fire modes. It can take a few minutes, and the app stays usable while it runs.
+
 ## 0.4.8: achievement icons and rarer tiers, hit accuracy, and skill energy in the theater
 
 ### New
