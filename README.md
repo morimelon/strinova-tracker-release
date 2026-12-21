@@ -33,14 +33,14 @@
 
 ---
 
-## 🆕 What's new in 0.4.9
+## 🆕 What's new in 0.4.10
 
-- **Head-to-head:** click an opponent in the Performance tab for every fight between the two of you, played on a zoomed-in piece of the map.
-- **Every shot in the theater:** a new layer draws each gunshot, and fire modes and scopes are icons on the gun.
-- **Faster and smoother:** no more freezing in the first seconds, smooth wheel scrolling, and a loading panel with your main's emotes.
-- **Live tracking that keeps up:** it reads while other windows cover the game on Windows 11, and names who you're watching in a replay.
-- **A welcome screen for new players:** the steps to your first match, and one button to import the replays you already have.
-- **A Discord status you can trust:** Ranked shows its round and score again, and opening the tracker mid-match works.
+- **Every upgrade's numbers:** point at an upgrade in the Economy tab for each stat it changes, and see each half's final build for every character.
+- **A new NOVA Impact:** turning yin and yang emblems in each tier's colours, and a few more rare penalties besides the untraded first death.
+- **A body map:** where your headshots and hits land, and where you take damage, on the Performance tab.
+- **Outfits and weapon skins** in your loadout, with a card for each in its rarity's colour.
+- **Glass all over:** tooltips and popups are glass and move smoothly, and the icons share one style.
+- **Fixes for live tracking:** spectating a friend no longer counts as your match, and character select is read for longer.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
@@ -260,6 +260,8 @@ Please [open an issue](https://github.com/morimelon/strinova-tracker-release/iss
 - [Strinova Wiki](https://strinova.org/wiki/): character, map, weapon and item data and art. Wiki text is CC BY-SA 4.0.
 - [lihaohong6/Strinova-data](https://github.com/lihaohong6/Strinova-data): the game tables the wiki is built from.
 - [stringify.gg](https://stringify.gg): Challenge tier icons.
+- [Game Icon Pack](https://nieobie.itch.io/free-icons) by Nieobie: most of the app's icons, and the style of the few drawn to match it. CC0 1.0.
+- [Strinova BWIKI](https://wiki.biligame.com/klbq/): the numbers for skill, armor and stringified upgrades.
 - [StrinovaHUB](https://strinovahub.com/): inspiration for the round theater.
 - Fonts, all under the SIL Open Font License: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) and [Inter](https://rsms.me/inter/), and for the themes [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Nunito](https://fonts.google.com/specimen/Nunito), [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic), [Orbitron](https://fonts.google.com/specimen/Orbitron), [Exo 2](https://fonts.google.com/specimen/Exo+2), [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P), [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans), [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One), [M PLUS 1](https://fonts.google.com/specimen/M+PLUS+1), [Major Mono Display](https://fonts.google.com/specimen/Major+Mono+Display) and [Martian Mono](https://fonts.google.com/specimen/Martian+Mono).
 

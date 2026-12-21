@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.4.10: every upgrade's numbers, a new NOVA Impact, and glass all over
+
+### New
+
+- **Upgrade numbers** (Economy tab): pointing at an upgrade shows every stat it changes, each with its own bar, from its base value to the upgraded one. Gun parts come from the game's data; skills, armor and stringified upgrades from the Chinese Strinova wiki.
+  - Upgrades sold back show as a loss, from the upgraded value back to the base. The half-time reset is no longer called selling.
+- **The final build** (Economy tab) has a row for each half, attack and defense, with the character it was bought for and the side. Pointing at an icon opens that character's build sheet for that half, with the slot you're pointing at lit.
+- **A body map** on the Performance tab's header stats: where your headshots and hits land, with your misses, and a heatmap of where you take damage.
+- **Outfits and weapon skins** in the Performance tab's loadout line, with the default weapon renders, and a card on hover for each in its rarity's colour.
+- **New NOVA Impact emblems:** a turning yin and yang in each tier's colours, faster the higher the tier, with an orbit ring from Pulse and a corona from Radiant. Pointing at **MU** says what it stands for: Momentum Units.
+- **More NOVA Impact penalties,** all rare, alongside the untraded first death: dying with a two-player lead in a round you then lose, dying in the P4 blast unless you were defusing, and being knocked out of your own plant or rescue.
+
+### Changed
+
+- **Tooltips** are glass, take a moment to pop in, fade in and out smoothly and glide to their new spot. They replace Windows' plain ones across the app. Graph tooltips and their hover marks glide from point to point.
+- **Popups** are glass too: encounter details, head-to-head, the achievement tag and font guides, the theme picker, the profile drawer and the dropdown menus.
+- **Icons across the app,** the navbar, the window buttons, achievements and the theater's statuses, are in one style, from the Game Icon Pack by Nieobie.
+- **The Discord status** keeps your name, level and rank hidden while the game loads and shows the app's version, and its character icons are the current ones from the wiki.
+- **Replays are read faster,** with as many at once as your PC's memory allows.
+- **The top weapons podium** (Profile tab) has bigger weapon renders, with more room between them and their names.
+- **The maps table** (Profile tab) centres every column but the map's name.
+- **The Economy tables' headers** sit centred.
+- **The theater** no longer shows hit accuracy for each round.
+
+### Fixed
+
+- **Spectating a friend** is no longer taken for your own match.
+- **Character select** is read for as long as its names are on screen.
+- **Windy Town's festival map** and **Pier Town's Halloween map** count as Windy Town and Pier Town instead of a second row of each.
+- **The accuracy chart's tooltip** (Profile tab) flips to the left near the right edge, so it no longer runs off.
+- **Build tooltips** close as soon as the cursor leaves the icon or the final build column, also after a click.
+
+### Note
+
+- Your matches are read again once the first time you open 0.4.10, for outfits and where you take damage. It can take a few minutes, and the app stays usable while it runs.
+
 ## 0.4.9: head-to-head fights, every shot in the theater, and a faster, smoother app
 
 ### New
