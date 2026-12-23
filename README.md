@@ -33,14 +33,14 @@
 
 ---
 
-## 🆕 What's new in 0.4.10
+## 🆕 What's new in 0.4.11
 
-- **Every upgrade's numbers:** point at an upgrade in the Economy tab for each stat it changes, and see each half's final build for every character.
-- **A new NOVA Impact:** turning yin and yang emblems in each tier's colours, and a few more rare penalties besides the untraded first death.
-- **A body map:** where your headshots and hits land, and where you take damage, on the Performance tab.
-- **Outfits and weapon skins** in your loadout, with a card for each in its rarity's colour.
-- **Glass all over:** tooltips and popups are glass and move smoothly, and the icons share one style.
-- **Fixes for live tracking:** spectating a friend no longer counts as your match, and character select is read for longer.
+- **Your level on the banner:** written along a glowing arc beside your name, with digits that roll over when you level up.
+- **Hovering ranks:** the Performance tab shows both of a player's ranks as emblems over a ring of light, lit as far as they've climbed.
+- **Both characters on every match:** match rows stack the icons of everyone you played, and the character filter finds a match by either.
+- **More filters:** characters by role and weapons by type, and every match with a character on their page.
+- **A bigger map page:** a larger minimap, and fights by area with your kill ranges, weapons and the enemies you meet most.
+- **Accents everywhere:** the Profile banner follows your theme and accent colour, and the Pixel theme has the current icons.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 

@@ -1,5 +1,42 @@
 # Changelog
 
+## 0.4.11: your level on the banner, hovering ranks, and both characters on every match
+
+### New
+
+- **Your level on the banner** (Profile tab): it's written along a glowing arc beside your name, in your theme's font and accent colour. Opening the app plays it in, and when you level up the digits roll over like an odometer, also for a level gained while the app was closed.
+- **The Performance tab's header** has each player's name and level the same way, with both their ranks as emblems hovering over a ring of light. The ring is split into the rank's divisions and lit as far as they've climbed.
+- **Both characters on every match:** a match row stacks the icons of everyone you played, with their names on the Matches page, and the character filter finds a match by either.
+- **More filters** (Profile tab): characters by role, and weapons by type.
+- **Headshot rate for every character,** also in matches where you played two.
+- **Every match with a character** is listed on their page.
+- **A map's page** has a bigger minimap, its modes as pills, and fights by area with your kill ranges, your weapons and the enemies you meet most.
+- **A match's date and time:** point at how long ago it was played.
+- **Importing replays** shows its progress in the top bar.
+
+### Changed
+
+- **The Profile banner** follows your theme and accent colour, has a bigger name, and drops the rank pills, the match count and your main.
+- **The Pixel theme** draws the same icons as the other themes, in pixels.
+- **Tooltips** come up a little sooner.
+- **The Challenge rank's latest change** names the match it came from, or says a newer match isn't counted yet.
+- **Rank point changes** have an up or down arrow.
+- **The selection bar** (Matches page) shows the win rate on a ring and what each figure is made of.
+- **The season menu** is wider, with each season's number as a pill, and the map menu has a picture of each map.
+- **The all statistics drawer** slides closed.
+- **The Discord status** shows the app's version on its logo until you reach the lobby, and shortens long damage numbers, like 5.7k.
+
+### Fixed
+
+- **Surrendered rounds** no longer show a bomb plant that never happened, and their kill feed says the match ended in a surrender.
+- **The Discord status** no longer gets stuck on an old round after character select.
+- **The final build's tooltip** stays inside the window.
+- **The top bar's icons** keep their size in the Pixel theme, and after leaving it.
+
+### Note
+
+- Your matches are read again once the first time you open 0.4.11, for the surrendered rounds. It can take a few minutes, and the app stays usable while it runs.
+
 ## 0.4.10: every upgrade's numbers, a new NOVA Impact, and glass all over
 
 ### New
