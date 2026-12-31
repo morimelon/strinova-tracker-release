@@ -26,10 +26,13 @@
 - **Kills with the wrong weapon:** about 4% of kills were credited to the hit before the one that made them.
 - **Kills by lingering skills,** like Nora's second awakening and Mara's and Ming's passives, are named after the skill, with its icon, instead of melee.
 - **Cielle's Mobile Shield** goes with her on the map instead of staying where it was deployed.
+- **Magazine sizes** (theater) go by what the gun holds that round. A bigger magazine that was sold, swapped or refunded no longer counts in later rounds.
+- **Planting** (theater) keeps the bomb's colour on the whole card. The planter's name was always green, and the card could flash green after going back from a defuse.
 
 ### Note
 
 - Your matches are read again once the first time you open 0.4.13, for the body maps, marks and pickups. It can take a few minutes, or longer with a few hundred replays, and the app stays usable while it runs.
+- The installer was replaced on December 31, 2026, with the magazine and planting fixes. The version is still 0.4.13, so the app won't offer it as an update: if you downloaded 0.4.13 before then or earlier that day, download it again and run it over yours.
 
 ## 0.4.12: player search, your in-game banner, and updates that show their progress
 
