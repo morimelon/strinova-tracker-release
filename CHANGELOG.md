@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.4.13: body maps, where everyone aims, and map marks in the theater
+
+### New
+
+- **Body maps:** in a match's Performance tab, point at a player's HS hit rate, hit accuracy or damage taken for a figure with their hits on it, and click for the whole picture. Head, body and legs unfold into 19 parts, each with its own icon, left and right apart, in four tabs: hits dealt, hits received, damage dealt and damage taken.
+- **Where everyone aims** (theater): click the icons under a player's avatar for where their camera points, how far up or down they aim in a small 3D scene, and which of WASD they hold, played back with the round. The icons now also light up for flying and attacking.
+- **Map marks** show as pins for five seconds, in the theater and on the Rounds tab's map. Point at one for what it's on, who put it there and when.
+- **Pickups** (theater): a list of everything taken off the ground, like the bomb, grenades, dropped armor and what skills leave behind.
+- **Disconnects:** anyone who lost the connection has a deep red tag on the scoreboard, with how often, for how long and whether they came back. In the theater, an icon beside their name shows it while it lasts.
+- **Your skins and crosshairs:** the Profile header counts the different weapon skins and outfits you've brought to your matches, and draws your crosshair and up to four earlier ones, with their dates.
+- **Intimacy:** the Encounters popup shows it for your in-game friends.
+
+### Changed
+
+- **Missed shots** (theater) run to where the bullet landed and end in a dot, with every pellet of a shotgun, where the replay records the bullets.
+- **Parties** are a thin plate in their own colour with the name up its side, in the Rounds and Economy tabs too. The letter only shows when a match has several of a kind, so a lone trio is just Trio.
+- **Four friends in Ranked** count as a squad with the fifth player, since Ranked doesn't take a party of four.
+- **The scoreboard** slides its plates in and counts its numbers up the first time you open a match. After that it's all there at once.
+- **The theater's layers** fit on one row in full screen.
+
+### Fixed
+
+- **A bomb going off before it was planted:** one planted after a round was already won could count in the next round, on the map, the clock and in NOVA Impact.
+- **Kills with the wrong weapon:** about 4% of kills were credited to the hit before the one that made them.
+- **Kills by lingering skills,** like Nora's second awakening and Mara's and Ming's passives, are named after the skill, with its icon, instead of melee.
+- **Cielle's Mobile Shield** goes with her on the map instead of staying where it was deployed.
+
+### Note
+
+- Your matches are read again once the first time you open 0.4.13, for the body maps, marks and pickups. It can take a few minutes, or longer with a few hundred replays, and the app stays usable while it runs.
+
 ## 0.4.12: player search, your in-game banner, and updates that show their progress
 
 ### New

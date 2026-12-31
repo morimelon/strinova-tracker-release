@@ -34,14 +34,15 @@
 
 ---
 
-## 🆕 What's new in 0.4.12
+## 🆕 What's new in 0.4.13
 
-- **Player search:** find anyone in your replays by name or UID, with your record with and against them, and their current rank from [Statnova](https://statnova.net/).
-- **Top 50 of each region:** APAC, Europe and the Americas in the search popup, with how often you've met them.
-- **Your in-game banner:** it heads the Profile in its frame, with your name and level badge.
-- **Who queued together:** the scoreboard marks duos, trios and squads with a coloured bar.
-- **A new Encounters popup:** a player's banner, both ranks, traits and your record with them.
-- **Updates that show their progress:** a popup follows them, and the new version opens by itself. This also fixes updates that closed the app and changed nothing.
+- **Body maps:** where a player's hits landed and where they were hit, down to 19 body parts, with the damage for each.
+- **Where everyone aims:** the theater shows a player's camera, how far up or down they aim, and which of WASD they hold.
+- **Map marks and pickups:** marks show as pins on the map, and a list has everything taken off the ground.
+- **Bullets that land:** a missed shot's line runs to where it hit, with every pellet of a shotgun.
+- **Disconnects:** a red tag on the scoreboard says who lost the connection and for how long.
+- **Your skins and crosshairs:** counted and drawn in the Profile header.
+- **Fixes:** bombs going off before they were planted, and kills credited to the wrong weapon.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
@@ -65,13 +66,13 @@ See the [changelog](CHANGELOG.md) for everything in this update.
     </td>
     <td valign="top">
       <h3>🎯 Performance and duels</h3>
-      One player's match in depth: every fight against each opponent on the map, weapons and skills used, an Attack / Defense split and the team-vs-team kill matrix.
+      One player's match in depth: every fight against each opponent on the map, weapons and skills used, body maps of hits and damage, an Attack / Defense split and the team-vs-team kill matrix.
     </td>
   </tr>
   <tr>
     <td valign="top">
       <h3>🎬 Round theater</h3>
-      Replay any round on the minimap with positions, health, weapons, ammo, grenades, skills, awakenings, the bomb and a timed kill feed. Scrub, zoom, rotate, follow a player or go full screen.
+      Replay any round on the minimap with positions, health, weapons, ammo, grenades, skills, awakenings, map marks, the bomb and a timed kill feed. See where each player aims. Scrub, zoom, rotate, follow a player or go full screen.
     </td>
     <td valign="top">
       <h3>💰 Economy</h3>
