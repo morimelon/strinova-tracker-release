@@ -8,11 +8,11 @@ Strinova Tracker is a fan-made tool. It isn't made, endorsed or supported by iDr
 
 ## 2. What it reads
 
-The app only reads replay files and the game's settings save on your PC, Windows' process and connection lists, and downloads your own replays and public wiki data. It never opens, reads, changes or injects into the game process, its memory or its network traffic.
+The app only reads replay files and the game's settings save on your PC, Windows' process and connection lists, and downloads your own replays, public wiki data and, when you look a player up, their public Statnova preview and ladder pages. It never opens, reads, changes or injects into the game process, its memory or its network traffic.
 
 ## 3. Your data
 
-Everything the app stores stays on your PC, in `%LOCALAPPDATA%\StrinovaTracker`. Nothing is uploaded or shared.
+Everything the app stores stays on your PC, in `%LOCALAPPDATA%\StrinovaTracker`. None of it is uploaded or shared. Looking a player up on Statnova sends that player's UID to the site, and nothing else; searching for a name reads its public ladder pages without sending the name. **Settings → Data & storage** turns both off.
 
 ## 4. Use at your own risk
 

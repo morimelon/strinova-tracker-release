@@ -6,14 +6,15 @@
   <a href="https://github.com/morimelon/strinova-tracker-release/releases/latest"><img src="https://img.shields.io/github/v/release/morimelon/strinova-tracker-release?style=flat-square&color=ff6a2b&labelColor=0b111b&label=release&cacheSeconds=3600" alt="Latest release"></a>
   <a href="https://github.com/morimelon/strinova-tracker-release/releases"><img src="https://img.shields.io/github/downloads/morimelon/strinova-tracker-release/total?style=flat-square&color=4d8dff&labelColor=0b111b" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/windows-10%20%7C%2011-8ab4ff?style=flat-square&labelColor=0b111b&logo=windows&logoColor=white" alt="Windows 10 or 11">
-  <img src="https://img.shields.io/badge/data-100%25%20local-22c99a?style=flat-square&labelColor=0b111b" alt="100% local data">
+  <img src="https://img.shields.io/badge/your%20matches-100%25%20local-22c99a?style=flat-square&labelColor=0b111b" alt="Your matches stay 100% local">
   <img src="https://img.shields.io/badge/price-free-ffb36b?style=flat-square&labelColor=0b111b" alt="Free">
 </p>
 
 <p align="center">
   <b>Your Strinova matches, decoded.</b><br>
   Strinova Tracker reads the replays the game already saves on your PC and turns them into a profile,<br>
-  full scoreboards and a round-by-round 2D theater. Nothing is uploaded, and the game is never touched.
+  full scoreboards and a round-by-round 2D theater.<br>
+  Your matches are never uploaded, and the game is never touched.
 </p>
 
 <p align="center">
@@ -33,14 +34,14 @@
 
 ---
 
-## 🆕 What's new in 0.4.11
+## 🆕 What's new in 0.4.12
 
-- **Your level on the banner:** written along a glowing arc beside your name, with digits that roll over when you level up.
-- **Hovering ranks:** the Performance tab shows both of a player's ranks as emblems over a ring of light, lit as far as they've climbed.
-- **Both characters on every match:** match rows stack the icons of everyone you played, and the character filter finds a match by either.
-- **More filters:** characters by role and weapons by type, and every match with a character on their page.
-- **A bigger map page:** a larger minimap, and fights by area with your kill ranges, weapons and the enemies you meet most.
-- **Accents everywhere:** the Profile banner follows your theme and accent colour, and the Pixel theme has the current icons.
+- **Player search:** find anyone in your replays by name or UID, with your record with and against them, and their current rank from [Statnova](https://statnova.net/).
+- **Top 50 of each region:** APAC, Europe and the Americas in the search popup, with how often you've met them.
+- **Your in-game banner:** it heads the Profile in its frame, with your name and level badge.
+- **Who queued together:** the scoreboard marks duos, trios and squads with a coloured bar.
+- **A new Encounters popup:** a player's banner, both ranks, traits and your record with them.
+- **Updates that show their progress:** a popup follows them, and the new version opens by itself. This also fixes updates that closed the app and changed nothing.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
@@ -95,6 +96,12 @@ See the [changelog](CHANGELOG.md) for everything in this update.
     <td valign="top">
       <h3>📡 Live match tracking <sup>experimental</sup></h3>
       Reads the game's screen, from the lobby to the results, to fill in your Discord status and your rank points. Off by default: <b>Settings → Tracking</b>.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🔎 Player search</h3>
+      Find anyone you've met by name or UID, with your record on their team and against it. Their current rank, ladder place and most played characters come from <a href="https://statnova.net/">Statnova</a>, along with the top 50 of each region.
     </td>
   </tr>
 </table>
@@ -177,7 +184,7 @@ An optional per-round impact score in Momentum Units (MU), built from kills, tra
 2. Run it. It installs for your Windows user only, so no administrator rights are needed.
 3. If Windows SmartScreen warns about an unrecognized app, click **More info → Run anyway**. The installer isn't code-signed; you can check it against the SHA-256 checksum in the release notes.
 
-The app tells you when a new version is out and can update itself: click the reminder, or use **Settings → Updates**.
+The app tells you when a new version is out and can update itself: click the reminder, or use **Settings → Updates**. It shows its progress and opens the new version when it's done.
 
 **Requirements:** Windows 10 or 11 (64-bit), the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) (already part of Windows 11), and Strinova on the same PC.
 
@@ -200,13 +207,14 @@ Strinova Tracker **never** opens, reads, writes or injects into the game process
 - 🖼️ with live match tracking on, screenshots the game window: from the desktop, the same capture PrintScreen makes, or with Windows' own window capture, as streaming apps use, while other windows cover it. No hooks, overlays or injected code
 - 💬 talks to the Discord app through Discord's standard local Rich Presence connection
 - 🌐 downloads your own replays, public game data and icons, and its own updates
+- 🔎 reads public pages on Statnova when you look a player up, search for a name or open a region's top 50
 
 > [!IMPORTANT]
 > This is a fan-made tool, provided as is. No third-party tool can promise how a game's anti-cheat will behave, so use it at your own risk. See the [terms](TERMS.md).
 
 ## 🔒 Privacy
 
-Everything stays on your PC in `%LOCALAPPDATA%\StrinovaTracker`. No accounts, no telemetry, no analytics. The only internet use:
+Everything the app stores stays on your PC in `%LOCALAPPDATA%\StrinovaTracker`, and none of it is uploaded. No accounts, no telemetry, no analytics. The only internet use:
 
 | Where | Why |
 | --- | --- |
@@ -214,6 +222,7 @@ Everything stays on your PC in `%LOCALAPPDATA%\StrinovaTracker`. No accounts, no
 | [strinova.org](https://strinova.org/wiki/) | character, map, weapon and rank data and art |
 | [lihaohong6/Strinova-data](https://github.com/lihaohong6/Strinova-data) | map, rank and upgrade tables |
 | [stringify.gg](https://stringify.gg) | Challenge tier icons, downloaded once |
+| [statnova.net](https://statnova.net/) | another player's rank when you look them up, which sends that player's UID, and its ladder pages when you search for a name or open a region's top 50 (you can turn this off) |
 | [images.weserv.nl](https://images.weserv.nl) | Discord loads the character badge on your status through this image proxy |
 | [github.com](https://github.com/morimelon/strinova-tracker-release/releases) | checks for new versions (you can turn this off) and downloads the ones you install |
 
@@ -261,7 +270,8 @@ Please [open an issue](https://github.com/morimelon/strinova-tracker-release/iss
 - [lihaohong6/Strinova-data](https://github.com/lihaohong6/Strinova-data): the game tables the wiki is built from.
 - [stringify.gg](https://stringify.gg): Challenge tier icons.
 - [Game Icon Pack](https://nieobie.itch.io/free-icons) by Nieobie: most of the app's icons, and the style of the few drawn to match it. CC0 1.0.
-- [Strinova BWIKI](https://wiki.biligame.com/klbq/): the numbers for skill, armor and stringified upgrades.
+- [Statnova](https://statnova.net/): other players' current ranks, and the top 50 of each region.
+- [Strinova BWIKI](https://wiki.biligame.com/klbq/): the numbers for skill, armor and stringified upgrades, and the frames around profile banners.
 - [StrinovaHUB](https://strinovahub.com/): inspiration for the round theater.
 - Fonts, all under the SIL Open Font License: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) and [Inter](https://rsms.me/inter/), and for the themes [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Nunito](https://fonts.google.com/specimen/Nunito), [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic), [Orbitron](https://fonts.google.com/specimen/Orbitron), [Exo 2](https://fonts.google.com/specimen/Exo+2), [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P), [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans), [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One), [M PLUS 1](https://fonts.google.com/specimen/M+PLUS+1), [Major Mono Display](https://fonts.google.com/specimen/Major+Mono+Display) and [Martian Mono](https://fonts.google.com/specimen/Martian+Mono).
 

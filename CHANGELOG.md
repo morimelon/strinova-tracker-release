@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.4.12: player search, your in-game banner, and updates that show their progress
+
+### New
+
+- **Player search** (top bar, or Ctrl+K): find anyone in your replays by name or UID, with your record on their team and against it, and the last three matches you shared.
+  - Picking a player also shows their current rank, points, ladder place and most played characters from [Statnova](https://statnova.net/), a fan-made stats site, with a link to the rest of their profile there.
+  - Names nobody in your replays has are looked for in the top 50 of APAC, Europe and the Americas.
+- **The top 50 of each region,** in tabs in the search popup: their place, points, rank and level, and how often you've met them.
+- **Your in-game banner** (Profile tab) heads the left column in its frame, with your name and your level's badge. Your cards stay under it on every profile tab, and the two columns scroll separately.
+- **Who queued together:** the scoreboard marks groups with a coloured bar in place of the team's, like Duo A, Trio B or Squad C. Replays don't record parties, so it goes by in-game friends on the same team and can miss someone.
+- **Update progress:** **Update now** opens a popup that follows the download and the install, and the next start says whether it worked.
+
+### Changed
+
+- **The Encounters popup** is rebuilt. It opens beside the player's own banner, with both their ranks, your win rate with them, a row and a bar for each trait, and the same Statnova card behind a button.
+- **Superstring and Singularity** have a starry rank bar, and Superstring's goes up to the 200 points Singularity starts at.
+- **Your level** shows beside your name in the Profile header when you point at it.
+- **The box under the traits chart** keeps one size whichever trait you point at.
+- **Close buttons** turn red when pointed at, without the circle.
+
+### Fixed
+
+- **Updates that closed the app and changed nothing:** the installer gave up without a word when it found the tracker still open. It now waits for the tracker to close, shows its progress and opens the new version by itself. If it can't finish, it puts the old version back and opens that.
+- **Ranked draws,** and other matches whose points couldn't be read off the screen, show the points they earned or cost, worked out from the points before and after.
+- **A misread rank** is no longer shown as where a match left you.
+- **Tooltips inside popups** are drawn over the popup, not blurred beneath it.
+- **The season filter** (Profile tab) fits its label, and weapon names keep clear of the podium's medals.
+
+### Note
+
+- Your matches are read again once the first time you open 0.4.12, for the banner frames and for who queued together. It can take a few minutes, and the app stays usable while it runs.
+- Looking a player up sends their UID to Statnova, one player at a time and only when you ask. Your matches and what you type aren't sent. Turn it off in **Settings → Data & storage**.
+
 ## 0.4.11: your level on the banner, hovering ranks, and both characters on every match
 
 ### New
