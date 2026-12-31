@@ -159,7 +159,7 @@ See the [changelog](CHANGELOG.md) for everything in this update.
 <img src="assets/screens/character.webp" alt="A character page" width="100%">
 </details>
 
-<sub>Screenshots use made-up player names.</sub>
+<sub>Every player, match and number in the screenshots is made up.</sub>
 
 ## 🎨 Themes
 
