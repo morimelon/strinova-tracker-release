@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.4.14: the match highlights editor, and a themed tray menu
+
+### New
+
+- **Match Highlights Editor** (test): a window that plays a match's live stats over clips you recorded of its replay in the game. Open it from **Settings → Match viewer → Stream overlay**.
+  - **A card for every player** with K/D/A, damage, score, health, armor, the gun in hand, loadout, skills, effects and their rank. Skills, grenades, melee weapons and rank emblems are 3D, health and armor count like the game's own damage numbers, and kills pop up one by one. Attackers are red and defenders blue.
+  - **Several cameras:** add a recording for each perspective. They line up by themselves from the game's clock, or by their sound, and you switch between them while it plays.
+  - **Auto-cut** switches the cameras for you, going by kills, clutches, site entries, plants and defuses.
+  - **A full timeline:** cut, copy, paste, split, trim and undo, with a right-click menu on everything. Your edit is kept for the match.
+  - **Save video** writes it all as one MP4 with the stats in it, made on your PC.
+  - **Streaming mode** puts the stats on a green, magenta or black background, to key out in OBS or another editor.
+  - **Overlay layout** lets you move and resize the cards and the kill feed.
+- **The tray icon's menu** and its hover label follow your theme, with the game and Discord status at the top.
+
+### Changed
+
+- **Rounds start when the barrier drops,** read from the replay instead of estimated, so the round timer matches the game's.
+- **After a round,** the Rounds tab and the theater play on until the next one starts, while the last damage, assists and score come in.
+
+### Fixed
+
+- **Losing points** shows a down arrow on the Profile's rank cards. It pointed up, also after dropping a division.
+- **Shotgun reloads that stop a shell short,** as Bai Mo's sometimes do in the game, no longer look like they're still going on.
+- **The Pixel theme's up and down arrows** can be told apart.
+
+### Note
+
+- The editor is a first test version. It takes Demolition matches only (casual, Challenge and Ranked), from the last 7 days, since the game doesn't play older replays. Matches with a saved edit stay available.
+- Your matches are read again once the first time you open 0.4.14, for the exact round starts and the reloads. It can take a few minutes, or longer with a few hundred replays, and the app stays usable while it runs.
+
 ## 0.4.13: body maps, where everyone aims, and map marks in the theater
 
 ### New

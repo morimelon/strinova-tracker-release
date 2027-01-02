@@ -34,15 +34,14 @@
 
 ---
 
-## 🆕 What's new in 0.4.13
+## 🆕 What's new in 0.4.14
 
-- **Body maps:** where a player's hits landed and where they were hit, down to 19 body parts, with the damage for each.
-- **Where everyone aims:** the theater shows a player's camera, how far up or down they aim, and which of WASD they hold.
-- **Map marks and pickups:** marks show as pins on the map, and a list has everything taken off the ground.
-- **Bullets that land:** a missed shot's line runs to where it hit, with every pellet of a shotgun.
-- **Disconnects:** a red tag on the scoreboard says who lost the connection and for how long.
-- **Your skins and crosshairs:** counted and drawn in the Profile header.
-- **Fixes:** bombs going off before they were planted, and kills credited to the wrong weapon.
+- **Match Highlights Editor** (test): plays a match's live stats over clips you recorded of its replay, with a card for every player.
+- **Several cameras:** recordings line up by themselves from the game's clock, and the auto-cut can switch between them for you.
+- **Save video:** one MP4 with the stats in it, or a plain background to key out in OBS.
+- **The tray icon's menu** follows your theme.
+- **Round times:** rounds start when the barrier drops, as the replay records it, and play on until the next one starts.
+- **Fixes:** losing rank points shows a down arrow, and short shotgun reloads end when they should.
 
 See the [changelog](CHANGELOG.md) for everything in this update.
 
@@ -100,9 +99,13 @@ See the [changelog](CHANGELOG.md) for everything in this update.
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td valign="top">
       <h3>🔎 Player search</h3>
       Find anyone you've met by name or UID, with your record on their team and against it. Their current rank, ladder place and most played characters come from <a href="https://statnova.net/">Statnova</a>, along with the top 50 of each region.
+    </td>
+    <td valign="top">
+      <h3>🎞️ Match Highlights Editor <sup>test</sup></h3>
+      Plays a match's live stats over your own recordings of its replay. Put several cameras together, let the auto-cut switch between them and save it all as one video. It draws on your recordings, never on the game.
     </td>
   </tr>
 </table>
@@ -227,7 +230,7 @@ Everything the app stores stays on your PC in `%LOCALAPPDATA%\StrinovaTracker`, 
 | [images.weserv.nl](https://images.weserv.nl) | Discord loads the character badge on your status through this image proxy |
 | [github.com](https://github.com/morimelon/strinova-tracker-release/releases) | checks for new versions (you can turn this off) and downloads the ones you install |
 
-Live match tracking reads its screenshots in memory and never uploads them. It keeps a small icon of each character you play, so it can recognise them later, and what it last read (your queue, party size, name, level and rank points, and the players in a match you spectate), so a restart picks up where it left off. Your Discord status only goes to the Discord app on your PC.
+Live match tracking reads its screenshots in memory and never uploads them. It keeps a small icon of each character you play, so it can recognise them later, and what it last read (your queue, party size, name, level and rank points, and the players in a match you spectate), so a restart picks up where it left off. Recordings you open in the Match Highlights Editor are read and saved on your PC only. Your Discord status only goes to the Discord app on your PC.
 
 ## 🗑️ Uninstall
 
@@ -273,8 +276,9 @@ Please [open an issue](https://github.com/morimelon/strinova-tracker-release/iss
 - [Game Icon Pack](https://nieobie.itch.io/free-icons) by Nieobie: most of the app's icons, and the style of the few drawn to match it. CC0 1.0.
 - [Statnova](https://statnova.net/): other players' current ranks, and the top 50 of each region.
 - [Strinova BWIKI](https://wiki.biligame.com/klbq/): the numbers for skill, armor and stringified upgrades, and the frames around profile banners.
+- [Mediabunny](https://mediabunny.dev/): reads and writes the videos in the Match Highlights Editor. MPL 2.0.
 - [StrinovaHUB](https://strinovahub.com/): inspiration for the round theater.
-- Fonts, all under the SIL Open Font License: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) and [Inter](https://rsms.me/inter/), and for the themes [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Nunito](https://fonts.google.com/specimen/Nunito), [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic), [Orbitron](https://fonts.google.com/specimen/Orbitron), [Exo 2](https://fonts.google.com/specimen/Exo+2), [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P), [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans), [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One), [M PLUS 1](https://fonts.google.com/specimen/M+PLUS+1), [Major Mono Display](https://fonts.google.com/specimen/Major+Mono+Display) and [Martian Mono](https://fonts.google.com/specimen/Martian+Mono).
+- Fonts, all under the SIL Open Font License: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) and [Inter](https://rsms.me/inter/), [Saira](https://fonts.google.com/specimen/Saira) and [DSEG7](https://github.com/keshikan/DSEG) in the Match Highlights Editor, and for the themes [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Nunito](https://fonts.google.com/specimen/Nunito), [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic), [Orbitron](https://fonts.google.com/specimen/Orbitron), [Exo 2](https://fonts.google.com/specimen/Exo+2), [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P), [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans), [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One), [M PLUS 1](https://fonts.google.com/specimen/M+PLUS+1), [Major Mono Display](https://fonts.google.com/specimen/Major+Mono+Display) and [Martian Mono](https://fonts.google.com/specimen/Martian+Mono).
 
 <br>
 
